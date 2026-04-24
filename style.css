@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: 'Bangers', cursive;
+    background-color: #0d1b2a;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e63946;
+    padding: 15px 30px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('https://images.unsplash.com/photo-1534447677768-be436bb09401') no-repeat center/cover;
+}
+
+.hero button {
+    padding: 10px 20px;
+    background-color: #e63946;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.about {
+    padding: 50px;
+    text-align: center;
+}
+
+.about img.jpg {
+    width: 500px;
+    border-radius: 100px;
+    margin-top: 20px;
+}
+
+.contact {
+    padding: 50px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1b263b;
+}
